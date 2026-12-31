@@ -1,4 +1,0 @@
-interface:
-  display_name: "Apex"
-  short_description: "Plan, cut, and review story-driven video"
-  default_prompt: "Use $apex to turn my footage into a clear story and check the finished cut."

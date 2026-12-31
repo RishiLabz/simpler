@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simpler"
+  short_description: "Turn rough ideas into clear prompts for any task"
+  default_prompt: "Use $simpler to improve my last prompt while preserving its intent and constraints."
